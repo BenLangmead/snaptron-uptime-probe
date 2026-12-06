@@ -8,3 +8,11 @@
 2026-12-06T12:57:08Z	tcp	port=80 state=open
 2026-12-06T12:57:08Z	dns	resolved=128.220.122.37
 2026-12-06T12:57:08Z	capture	file=failure-20261206T125708Z.txt
+2026-12-06T21:02:59Z	egress	ip=52.188.87.69 runner=GitHub Actions 1000002865
+2026-12-06T21:02:59Z	target	code=503 total=0.132230 connect=0.100078 tls=0.123956 bytes=107
+2026-12-06T21:02:59Z	capture	reason=target_probe_failed
+2026-12-06T21:02:59Z	control	code=403 total=0.070927 connect=0.046251 tls=0.055348 bytes=5659
+2026-12-06T21:02:59Z	tcp	port=443 state=open
+2026-12-06T21:02:59Z	tcp	port=80 state=open
+2026-12-06T21:02:59Z	dns	resolved=128.220.122.37
+2026-12-06T21:03:00Z	capture	file=failure-20261206T210259Z.txt
