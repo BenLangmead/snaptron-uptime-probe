@@ -1,0 +1,8 @@
+2026-12-07T02:25:17Z	egress	ip=20.64.25.4 runner=GitHub Actions 1000002866
+2026-12-07T02:25:17Z	target	code=503 total=0.503446 connect=0.402757 tls=0.457070 bytes=107
+2026-12-07T02:25:17Z	capture	reason=target_probe_failed
+2026-12-07T02:25:18Z	control	code=403 total=0.235803 connect=0.202829 tls=0.219259 bytes=5657
+2026-12-07T02:25:18Z	tcp	port=443 state=open
+2026-12-07T02:25:18Z	tcp	port=80 state=open
+2026-12-07T02:25:18Z	dns	resolved=128.220.122.37
+2026-12-07T02:25:18Z	capture	file=failure-20261207T022518Z.txt
